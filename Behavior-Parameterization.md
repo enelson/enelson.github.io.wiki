@@ -2,9 +2,13 @@
 
 ![](http://geeknizer.com/wp-content/uploads/2013/07/lambda-java8.jpg)
 
-## What it is
+## Overview
 
-### Concept similar to type parameterization
+Behavior parameterization is a technique to improve code modularity by allowing the caller to pass custom behavior to a method as a parameter. Hence the name: behavior parameterization.
+
+In this article, I will show you how it is possible to improve the design using behavior parameterization first by using Functional Interfaces, then further improve the example using Java 8 lambda expressions.
+
+## Concept similar to type parameterization
 
 Behavior parameterization is far less scary than it sounds. It espouses the same concepts that type parameterization does. Type parameterization (generics) is, in essence, a place holder for types in a class/method/field. The writer is saying that they don't want to define the type here, and allow the consumer to define the type later. This is the case when the class/method/field behavior doesn't rely on the type to define its behavior. So flexibility is given to the consumer to use whatever type they like, or at least within the bound of the type definition:
 
@@ -14,7 +18,7 @@ public <T> T doWork(T obj);
 
 Here, `doWork()` can take any user-defined type, because the type has no bearing on the behavior of the method. A good example of this is the `List<T>` type. A list's behavior works the same no matter what type it contains. So it doesn't make sense for the writer of List to hard-code what the list can contain. Let the consumer of `List` define that later.
 
-### Correlation
+## Moving to behavior parameterization
 
 To broach the subject of behavior parameterization, let's start with a simple example. Lets say we have a class called `AnimalContainer` which contains many types of animals. We may want to have a simple method called `filter()` that allows us to filter out certain types of animals.
 
