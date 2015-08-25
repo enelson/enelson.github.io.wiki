@@ -58,7 +58,7 @@ What would be nice is to take an approach similar to what we were doing with typ
 
 But how does one do this? Generics make this easy for types, but how do you put a place holder in for behavior? This is facilitated by functional interfaces. 
 
-## Functional Interfaces
+## Functional Interfaces as Behavior Parameters
 
 A functional interface is very simple: it's just an interface with one non-default and non-static method. Seems kind of weird right? Like a waste of typing to create an interface with just one method. But it'll soon be clear why this structure is important when we get to the section of lambda expressions. 
 
