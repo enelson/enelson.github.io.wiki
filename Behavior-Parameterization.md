@@ -6,7 +6,7 @@
 
 Behavior parameterization is a technique to improve code modularity by allowing the caller to pass custom **behavior** to a method as a **parameter**. Hence the name: behavior parameterization.
 
-In this article, I will show you how it is possible to improve the design using **behavior parameterization** first by using Functional Interfaces, then further improve the example using Java 8 lambda expressions.
+In this article, I will show you how it is possible to improve the design using **behavior parameterization** first by using *Functional Interfaces*, then further improve the example using Java 8 lambda expressions.
 
 ## Concept similar to type parameterization
 
