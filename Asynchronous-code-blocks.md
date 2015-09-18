@@ -87,7 +87,7 @@ public class MyController extends BaseController {
     public void asyncGetDataAgain(MyRequest request, @Suspended AsyncResponse asyncResponse) {
         async(asyncResponse, request, (asyncResp, request) -> {
             String result = myService.anotherVeryExpensiveOperation(request);
-            asyncResponse.resume(result);
+            asyncResp.resume(result);
         });
     }
 }
